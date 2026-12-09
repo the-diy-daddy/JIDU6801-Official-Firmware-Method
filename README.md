@@ -111,4 +111,12 @@ Part 2 Video (coming soon)- (STM32 firmware build + Wiring)
 
 3. We'll do final wiring (very easy)
 
+---
+
 **OFFICIAL METHOD, YOU WILL BE ABLE TO FLASH FUTURE UPDATES JUST LIKE ANY 6101/6J01 ROUTER**
+
+---
+
+**CREDITS**
+
+JIDU6801-PR and it's author: https://github.com/openwrt/openwrt/pull/25468
