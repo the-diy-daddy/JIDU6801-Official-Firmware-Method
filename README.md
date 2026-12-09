@@ -120,3 +120,13 @@ Part 2 Video (coming soon)- (STM32 firmware build + Wiring)
 **CREDITS**
 
 JIDU6801-PR and it's author: https://github.com/openwrt/openwrt/pull/25468
+
+---
+
+**⚠️ IMPORTANT — WHY THIS IS A 2-PART SERIES:**
+
+The JIDU6801 has an eFuse-locked bootloader (FIP) that verifies Jio's signature and ignores custom bootcmd settings on reboot.
+
+• Part 1 (This Video): UART access, TFTP initramfs boot, full MTD backup, flashing official OpenWrt sysupgrade.bin, and proving full hardware functionality.
+
+• Part 2 (Coming Next): Wiring a low-cost STM32F103 microcontroller inside the router so it automatically boots straight into OpenWrt on every power cut and reboot — completely hands-free!
